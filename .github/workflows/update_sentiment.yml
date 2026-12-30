@@ -38,7 +38,8 @@ jobs:
           else
             python fetch_and_publish_sentiment.py --session "4:00 PM IST"
           fi
-          cp sentiment_dashboard.html index.html
+          # cp sentiment_dashboard.html index.html
+          git add sentiment_data.json sentiment_dashboard.html index.html
 
       - name: Commit and push updated dashboard
         run: |
