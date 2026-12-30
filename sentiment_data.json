@@ -1,37 +1,117 @@
 {
   "sessions": {
     "4:00 PM IST": {
-      "updated_at": "30 Dec 2026 18:44 IST",
+      "updated_at": "31 Dec 2026 04:13 IST",
       "assets": {
-        "Bitcoin (BTC/USD)": {
-          "score": -8.0,
-          "reading": "Alternative.me F&G: 10/100 (Extreme Fear)",
-          "source": "Alternative.me"
+        "US30 (Dow Jones)": {
+          "score": 0.3,
+          "reading": "CFTC COT (2026-12-28): Net +0.7K (+1.0% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 50448.66,
+            "h": 50495.69,
+            "l": 49858.83,
+            "c": 49962.51
+          }
+        },
+        "NASDAQ": {
+          "score": 3.7,
+          "reading": "CFTC COT (2026-12-28): Net +34.8K (+12.9% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 24973.02,
+            "h": 24999.65,
+            "l": 24565.92,
+            "c": 24729.82
+          }
         },
         "Gold (XAU/USD & MCX)": {
-          "score": 10.0,
-          "reading": "CFTC COT (2026-12-21): Net +169.8K (+45.8% OI)",
-          "source": "CFTC COT"
+          "score": -10.0,
+          "reading": "CFTC COT (2026-12-28): Net -24.6K (-36.2% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 3537.0,
+            "h": 3537.0,
+            "l": 3537.0,
+            "c": 3537.0
+          }
         },
         "Silver (XAG/USD & MCX)": {
-          "score": 3.0,
-          "reading": "CFTC COT (2026-12-21): Net +11.8K (+10.5% OI)",
-          "source": "CFTC COT"
+          "score": 2.8,
+          "reading": "CFTC COT (2026-12-28): Net +11.2K (+9.7% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 40.65,
+            "h": 40.65,
+            "l": 40.65,
+            "c": 40.65
+          }
         },
         "Crude Oil (WTI / MCX)": {
-          "score": 0.5,
-          "reading": "CFTC COT (2026-12-21): Net +30.0K (+1.6% OI)",
-          "source": "CFTC COT"
+          "score": 0.4,
+          "reading": "CFTC COT (2026-12-28): Net +26.4K (+1.4% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 77.43,
+            "h": 77.43,
+            "l": 77.43,
+            "c": 77.43
+          }
         },
         "Natural Gas (NG / MCX)": {
           "score": -4.5,
-          "reading": "CFTC COT (2026-12-21): Net -233.2K (-15.6% OI)",
-          "source": "CFTC COT"
+          "reading": "CFTC COT (2026-12-28): Net -233.8K (-15.7% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 2.76,
+            "h": 2.76,
+            "l": 2.76,
+            "c": 2.76
+          }
         },
-        "US30 (Dow Jones)": {
-          "score": 0.2,
-          "reading": "CFTC COT (2026-12-21): Net +0.4K (+0.5% OI)",
-          "source": "CFTC COT"
+        "Nifty 50": {
+          "score": -2.0,
+          "reading": "Close 25,078.65 (-0.78%)",
+          "source": "Yahoo Finance",
+          "ohlc": {
+            "o": 25322.3,
+            "h": 25496.3,
+            "l": 25027.25,
+            "c": 25078.65
+          }
+        },
+        "Sensex": {
+          "score": -1.7,
+          "reading": "Close 81,642.69 (-0.66%)",
+          "source": "Yahoo Finance",
+          "ohlc": {
+            "o": 82376.35,
+            "h": 82940.27,
+            "l": 81465.57,
+            "c": 81642.69
+          }
+        },
+        "Bank Nifty": {
+          "score": -0.8,
+          "reading": "Close 62,653.45 (-0.31%)",
+          "source": "Yahoo Finance",
+          "ohlc": {
+            "o": 63037.95,
+            "h": 63366.25,
+            "l": 62397.25,
+            "c": 62653.45
+          }
+        },
+        "Gift-Nifty": {
+          "score": -2.0,
+          "reading": "Close 25,078.65 (-0.78%)",
+          "source": "Yahoo Finance",
+          "ohlc": {
+            "o": 25322.3,
+            "h": 25496.3,
+            "l": 25027.25,
+            "c": 25078.65
+          }
         }
       }
     },
