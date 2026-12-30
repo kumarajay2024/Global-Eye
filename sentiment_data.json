@@ -1,36 +1,36 @@
 {
   "sessions": {
     "4:00 PM IST": {
-      "updated_at": "2026-12-30 16:43 IST",
+      "updated_at": "30 Dec 2026 18:43 IST",
       "assets": {
         "Bitcoin (BTC/USD)": {
           "score": -8.0,
-          "reading": "Alt.me F&G: 10/100 (Extreme Fear)",
+          "reading": "Alternative.me F&G: 10/100 (Extreme Fear)",
           "source": "Alternative.me"
         },
         "Gold (XAU/USD & MCX)": {
           "score": 10.0,
-          "reading": "COT (2026-12-21): Net +169,813 (+45.8% OI)",
+          "reading": "CFTC COT (2026-12-21): Net +169.8K (+45.8% OI)",
           "source": "CFTC COT"
         },
         "Silver (XAG/USD & MCX)": {
-          "score": 2.6,
-          "reading": "COT (2026-12-21): Net +11,837 (+10.5% OI)",
+          "score": 3.0,
+          "reading": "CFTC COT (2026-12-21): Net +11.8K (+10.5% OI)",
           "source": "CFTC COT"
         },
         "Crude Oil (WTI / MCX)": {
-          "score": 0.4,
-          "reading": "COT (2026-12-21): Net +30,039 (+1.6% OI)",
+          "score": 0.5,
+          "reading": "CFTC COT (2026-12-21): Net +30.0K (+1.6% OI)",
           "source": "CFTC COT"
         },
         "Natural Gas (NG / MCX)": {
-          "score": -3.9,
-          "reading": "COT (2026-12-21): Net -233,186 (-15.6% OI)",
+          "score": -4.5,
+          "reading": "CFTC COT (2026-12-21): Net -233.2K (-15.6% OI)",
           "source": "CFTC COT"
         },
         "US30 (Dow Jones)": {
-          "score": 0.1,
-          "reading": "COT (2026-12-21): Net +400 (+0.5% OI)",
+          "score": 0.2,
+          "reading": "CFTC COT (2026-12-21): Net +0.4K (+0.5% OI)",
           "source": "CFTC COT"
         }
       }
