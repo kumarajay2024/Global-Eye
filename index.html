@@ -39,39 +39,6 @@
       font-family: 'Inter', system-ui, sans-serif;
     }
 
-    input[type="range"].sentiment-slider {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 100%;
-      height: 6px;
-      border-radius: 9999px;
-      background: linear-gradient(90deg, #ef4444 0%, #f59e0b 50%, #10b981 100%);
-      outline: none;
-      cursor: pointer;
-    }
-    input[type="range"].sentiment-slider::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 16px;
-      height: 16px;
-      border-radius: 50%;
-      background: #f9fafb;
-      border: 2px solid #0b0f19;
-      box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
-      transition: transform 0.15s ease;
-    }
-    input[type="range"].sentiment-slider::-webkit-slider-thumb:hover {
-      transform: scale(1.18);
-    }
-    input[type="range"].sentiment-slider::-moz-range-thumb {
-      width: 16px;
-      height: 16px;
-      border-radius: 50%;
-      background: #f9fafb;
-      border: 2px solid #0b0f19;
-      box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
-    }
-
     .meter-bar {
       transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1), left 0.45s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease;
     }
@@ -116,13 +83,11 @@
         <!-- Live IST Date, Clock & Controls -->
         <div class="flex flex-wrap items-center gap-3">
           <div class="bg-slate-900/90 border border-slate-800 rounded-xl px-4 py-2.5 flex flex-wrap items-center gap-3">
-            <!-- 1. LIVE IST DATE -->
             <div>
               <div class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Date (IST)</div>
               <div id="istDate" class="font-mono text-sm sm:text-base font-bold text-indigo-300 tracking-tight">---, -- --- ----</div>
             </div>
             <div class="h-8 w-px bg-slate-800"></div>
-            <!-- IST Digital Clock -->
             <div>
               <div class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Time (Asia/Kolkata)</div>
               <div id="istClock" class="font-mono text-base sm:text-lg font-bold text-white tracking-tight">--:--:-- --</div>
@@ -170,11 +135,10 @@
 
     <!-- ==================== INDIA MARKET PULSE: NIFTY VIX & FII/DII ==================== -->
     <section class="grid grid-cols-1 lg:grid-cols-3 gap-3 sm:gap-4">
-      <!-- 2. NIFTY VIX (INDIA VIX) -->
       <div class="bg-cardbg border border-cardborder rounded-2xl p-4 shadow-md flex flex-col justify-between">
         <div class="flex items-center justify-between">
           <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400">Nifty VIX (India VIX)</span>
-          <span id="vixBadge" class="text-[11px] font-semibold px-2 py-0.5 rounded-full border bg-amber-500/15 text-amber-300 border-amber-500/30">Low Volatility</span>
+          <span id="vixBadge" class="text-[11px] font-semibold px-2 py-0.5 rounded-full border bg-emerald-500/15 text-emerald-300 border-emerald-500/30">Low Volatility</span>
         </div>
         <div class="mt-2 flex items-baseline gap-3">
           <span id="vixValue" class="font-mono text-2xl sm:text-3xl font-extrabold text-white">13.40</span>
@@ -183,7 +147,6 @@
         <div id="vixDate" class="mt-1.5 text-[11px] text-slate-400">Updated: 30 Dec 2026 &bull; Lower VIX = Calm / Bullish bias</div>
       </div>
 
-      <!-- 3A. FII CASH ACTIVITY (BUY / SELL / NET) -->
       <div class="bg-cardbg border border-cardborder rounded-2xl p-4 shadow-md flex flex-col justify-between">
         <div class="flex items-center justify-between">
           <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400">FII / FPI Cash (&#8377; Cr)</span>
@@ -202,7 +165,6 @@
         <div id="fiiDate" class="mt-1.5 text-[11px] text-slate-400">Provisional Cash Segment &bull; 29 Dec 2026</div>
       </div>
 
-      <!-- 3B. DII CASH ACTIVITY (BUY / SELL / NET) -->
       <div class="bg-cardbg border border-cardborder rounded-2xl p-4 shadow-md flex flex-col justify-between">
         <div class="flex items-center justify-between">
           <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400">DII Cash (&#8377; Cr)</span>
@@ -237,7 +199,7 @@
         <div class="text-xs font-medium text-slate-400">Bullish Markets</div>
         <div class="mt-1.5 flex items-baseline gap-2">
           <span id="kpiBullish" class="font-mono text-2xl font-extrabold text-emerald-400">0</span>
-          <span class="kpi-total text-xs text-slate-500">/ 11</span>
+          <span class="kpi-total text-xs text-slate-500">/ 13</span>
         </div>
         <div class="mt-1 text-xs text-emerald-500/80">Score &ge; +1.5</div>
       </div>
@@ -246,7 +208,7 @@
         <div class="text-xs font-medium text-slate-400">Bearish Markets</div>
         <div class="mt-1.5 flex items-baseline gap-2">
           <span id="kpiBearish" class="font-mono text-2xl font-extrabold text-rose-400">0</span>
-          <span class="kpi-total text-xs text-slate-500">/ 11</span>
+          <span class="kpi-total text-xs text-slate-500">/ 13</span>
         </div>
         <div class="mt-1 text-xs text-rose-500/80">Score &le; -1.5</div>
       </div>
@@ -255,7 +217,7 @@
         <div class="text-xs font-medium text-slate-400">Neutral Markets</div>
         <div class="mt-1.5 flex items-baseline gap-2">
           <span id="kpiNeutral" class="font-mono text-2xl font-extrabold text-amber-400">0</span>
-          <span class="kpi-total text-xs text-slate-500">/ 11</span>
+          <span class="kpi-total text-xs text-slate-500">/ 13</span>
         </div>
         <div class="mt-1 text-xs text-amber-500/80">-1.5 to +1.5</div>
       </div>
@@ -301,15 +263,16 @@
 
   <script>
     // =========================================================================
-    // 1. SEEDED BASELINE DATA (Dec 30, 2026) FOR 4:00 PM & 10:30 PM IST
+    // 1. SEEDED BASELINE DATA (Dec 30, 2026)
+    //    Order: All Indices (Indian + US) -> Precious Metals -> Energy -> Crypto
     // =========================================================================
     const ASSET_CLASSES = [
       'All',
       'Indian Equities',
+      'US Equities',
       'Precious Metals',
       'Energy Commodities',
-      'Cryptocurrency',
-      'US Equities'
+      'Cryptocurrency'
     ];
 
     const initialMarketPulse = {
@@ -319,14 +282,15 @@
     };
 
     const initialAssets = [
+      // --- INDIAN INDICES ---
       {
         id: 'nifty50',
         name: 'Nifty 50',
         assetClass: 'Indian Equities',
         cftcKeyword: null,
         binanceSymbol: null,
-        s4pm: { score: 3.3, reading: 'Spot ~25,275 (+0.46%) | Breadth positive' },
-        s1030pm: { score: 3.3, reading: 'EOD Locked | GIFT Nifty steady' }
+        s4pm: { score: -2.4, reading: 'EOD -0.78% | Metal & FMCG drag', ohlc: { o: 25410.00, h: 25478.75, l: 25045.20, c: 25078.00 } },
+        s1030pm: { score: -2.4, reading: 'EOD Locked | Nifty Futures 25,230', ohlc: { o: 25410.00, h: 25478.75, l: 25045.20, c: 25078.00 } }
       },
       {
         id: 'sensex',
@@ -334,8 +298,8 @@
         assetClass: 'Indian Equities',
         cftcKeyword: null,
         binanceSymbol: null,
-        s4pm: { score: 3.0, reading: 'Dalal St. positive breadth' },
-        s1030pm: { score: 3.0, reading: 'EOD Locked' }
+        s4pm: { score: -2.6, reading: 'EOD -0.77% (-635.56 pts) | Breadth negative', ohlc: { o: 82510.00, h: 82878.86, l: 81480.15, c: 81546.42 } },
+        s1030pm: { score: -2.6, reading: 'EOD Locked', ohlc: { o: 82510.00, h: 82878.86, l: 81480.15, c: 81546.42 } }
       },
       {
         id: 'banknifty',
@@ -343,17 +307,46 @@
         assetClass: 'Indian Equities',
         cftcKeyword: null,
         binanceSymbol: null,
-        s4pm: { score: 1.5, reading: 'Neutral-to-Bullish PCR' },
-        s1030pm: { score: 1.5, reading: 'EOD Locked' }
+        s4pm: { score: 1.2, reading: 'Private Banks resilient | Neutral-Bullish PCR', ohlc: { o: 62980.00, h: 63240.50, l: 62650.00, c: 63010.25 } },
+        s1030pm: { score: 1.2, reading: 'EOD Locked', ohlc: { o: 62980.00, h: 63240.50, l: 62650.00, c: 63010.25 } }
       },
+      {
+        id: 'giftnifty',
+        name: 'Gift-Nifty',
+        assetClass: 'Indian Equities',
+        cftcKeyword: null,
+        binanceSymbol: null,
+        s4pm: { score: 0.8, reading: 'Futures premium ~151 pts vs Nifty Spot', ohlc: { o: 25430.50, h: 25485.00, l: 25195.00, c: 25230.00 } },
+        s1030pm: { score: 0.5, reading: 'Evening GIFT City session active', ohlc: { o: 25430.50, h: 25485.00, l: 25195.00, c: 25242.50 } }
+      },
+      // --- US INDICES ---
+      {
+        id: 'us30',
+        name: 'US30 (Dow Jones)',
+        assetClass: 'US Equities',
+        cftcKeyword: 'DJIA',
+        binanceSymbol: null,
+        s4pm: { score: 1.8, reading: 'Pre-market | CNN F&G: 52, AAII 41.5% Bull', ohlc: { o: 50448.66, h: 50495.69, l: 50361.30, c: 50455.94 } },
+        s1030pm: { score: -1.4, reading: 'NY Live | Softening below 50,200', ohlc: { o: 50448.66, h: 50495.69, l: 50179.89, c: 50183.42 } }
+      },
+      {
+        id: 'nasdaq',
+        name: 'NASDAQ',
+        assetClass: 'US Equities',
+        cftcKeyword: 'NASDAQ-100',
+        binanceSymbol: null,
+        s4pm: { score: -1.5, reading: 'Tech drag (-0.61%) | Treasury yields firm', ohlc: { o: 25085.20, h: 25140.00, l: 24890.50, c: 24936.00 } },
+        s1030pm: { score: -1.8, reading: 'NY Live | Semiconductor pressure', ohlc: { o: 24950.00, h: 25020.40, l: 24810.25, c: 24865.80 } }
+      },
+      // --- PRECIOUS METALS ---
       {
         id: 'gold',
         name: 'Gold (XAU/USD & MCX)',
         assetClass: 'Precious Metals',
         cftcKeyword: 'GOLD - COMMODITY',
         binanceSymbol: null,
-        s4pm: { score: 5.0, reading: 'CFTC Net Long 168.6K | +1.66%' },
-        s1030pm: { score: 5.4, reading: 'US Session steady | COT Bullish' }
+        s4pm: { score: 4.5, reading: 'CFTC Net Long | Pullback to $3,553.50', ohlc: { o: 3598.40, h: 3612.80, l: 3541.20, c: 3553.50 } },
+        s1030pm: { score: 4.8, reading: 'COMEX session | COT Bullish', ohlc: { o: 3598.40, h: 3612.80, l: 3541.20, c: 3562.10 } }
       },
       {
         id: 'silver',
@@ -361,17 +354,18 @@
         assetClass: 'Precious Metals',
         cftcKeyword: 'SILVER - COMMODITY',
         binanceSymbol: null,
-        s4pm: { score: 3.5, reading: 'Precious metals momentum' },
-        s1030pm: { score: 3.8, reading: 'COMEX active session' }
+        s4pm: { score: 3.2, reading: 'Precious metals momentum', ohlc: { o: 39.45, h: 40.10, l: 38.90, c: 39.72 } },
+        s1030pm: { score: 3.5, reading: 'COMEX active session', ohlc: { o: 39.45, h: 40.18, l: 38.90, c: 39.88 } }
       },
+      // --- ENERGY COMMODITIES ---
       {
         id: 'crudeoil',
         name: 'Crude Oil (WTI / MCX)',
         assetClass: 'Energy Commodities',
         cftcKeyword: 'WTI-PHYSICAL',
         binanceSymbol: null,
-        s4pm: { score: 0.5, reading: 'Awaiting US inventory/NYMEX' },
-        s1030pm: { score: -0.8, reading: 'NYMEX active session' }
+        s4pm: { score: -3.2, reading: 'MCX Crude -2.96% (Rs 7,437) | Inventory build', ohlc: { o: 81.40, h: 81.95, l: 78.60, c: 78.95 } },
+        s1030pm: { score: -3.5, reading: 'NYMEX active session', ohlc: { o: 81.40, h: 81.95, l: 78.40, c: 78.75 } }
       },
       {
         id: 'naturalgas',
@@ -379,44 +373,36 @@
         assetClass: 'Energy Commodities',
         cftcKeyword: 'NAT GAS NYME',
         binanceSymbol: null,
-        s4pm: { score: -1.2, reading: 'Storage watch' },
-        s1030pm: { score: -1.5, reading: 'NYMEX evening session' }
+        s4pm: { score: -1.2, reading: 'Storage watch', ohlc: { o: 3.68, h: 3.74, l: 3.56, c: 3.61 } },
+        s1030pm: { score: -1.5, reading: 'NYMEX evening session', ohlc: { o: 3.68, h: 3.74, l: 3.54, c: 3.59 } }
       },
+      // --- CRYPTOCURRENCY ---
       {
         id: 'bitcoin',
         name: 'Bitcoin (BTC/USD)',
         assetClass: 'Cryptocurrency',
         cftcKeyword: null,
-        binanceSymbol: null,
-        s4pm: { score: -7.6, reading: 'Alternative.me F&G: 12/100 Extreme Fear' },
-        s1030pm: { score: -7.6, reading: 'Alternative.me F&G: 12/100 Extreme Fear' }
+        binanceSymbol: 'BTCUSDT',
+        s4pm: { score: -7.6, reading: 'Alternative.me F&G: 12/100 Extreme Fear', ohlc: { o: 48120.00, h: 49150.00, l: 47710.00, c: 48800.00 } },
+        s1030pm: { score: -7.6, reading: 'Alternative.me F&G: 12/100 Extreme Fear', ohlc: { o: 48120.00, h: 49150.00, l: 47710.00, c: 48800.00 } }
       },
       {
         id: 'ethusdt',
-        name: 'ETHUSDT',
+        name: 'Ethereum (ETH/USD)',
         assetClass: 'Cryptocurrency',
         cftcKeyword: null,
         binanceSymbol: 'ETHUSDT',
-        s4pm: { score: -2.0, reading: 'Click Collect Now for live Binance 24h momentum' },
-        s1030pm: { score: -2.0, reading: 'Click Collect Now for live Binance 24h momentum' }
+        s4pm: { score: 2.3, reading: 'ETH trading near $1,576.31 (+1.85%)', ohlc: { o: 1547.70, h: 1592.40, l: 1538.10, c: 1576.31 } },
+        s1030pm: { score: 2.3, reading: 'ETH trading near $1,576.31 (+1.85%)', ohlc: { o: 1547.70, h: 1592.40, l: 1538.10, c: 1576.31 } }
       },
       {
         id: 'solusdt',
-        name: 'SOLUSDT',
+        name: 'Solana (SOL/USD)',
         assetClass: 'Cryptocurrency',
         cftcKeyword: null,
         binanceSymbol: 'SOLUSDT',
-        s4pm: { score: 1.3, reading: 'Click Collect Now for live Binance 24h momentum' },
-        s1030pm: { score: 1.3, reading: 'Click Collect Now for live Binance 24h momentum' }
-      },
-      {
-        id: 'us30',
-        name: 'US30 (Dow Jones)',
-        assetClass: 'US Equities',
-        cftcKeyword: 'DJIA',
-        binanceSymbol: null,
-        s4pm: { score: 2.8, reading: 'Pre-market | CNN F&G: 52, AAII 41.5% Bull' },
-        s1030pm: { score: 3.3, reading: 'NY Live | VIX 15.43, CNN F&G: 52' }
+        s4pm: { score: 1.4, reading: 'Click Collect Now for live Binance 24h OHLC', ohlc: { o: 118.40, h: 122.10, l: 116.80, c: 119.75 } },
+        s1030pm: { score: 1.4, reading: 'Click Collect Now for live Binance 24h OHLC', ohlc: { o: 118.40, h: 122.10, l: 116.80, c: 119.75 } }
       }
     ];
 
@@ -451,6 +437,12 @@
     function formatCr(num) {
       const n = Number(num || 0);
       return n.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function formatPrice(val) {
+      if (val === null || val === undefined || val === '' || isNaN(Number(val))) return '--';
+      const n = Number(val);
+      return n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     }
 
     function getSignalMeta(score) {
@@ -565,9 +557,7 @@
         if (!resp.ok) return;
         const data = await resp.json();
         mergeExternalJSON(data, 'GitHub Actions Sync');
-      } catch (err) {
-        // Running locally or sentiment_data.json not yet generated
-      }
+      } catch (_) {}
     }
 
     function mergeExternalJSON(parsed, sourceLabel) {
@@ -578,33 +568,25 @@
         if (mp.dii) state.marketPulse.dii = { ...state.marketPulse.dii, ...mp.dii };
       }
 
-      // Support GitHub Actions format: { sessions: { "4:00 PM IST": { updated_at, assets: { name: {score, reading} } }, ... } }
       if (parsed.sessions && typeof parsed.sessions === 'object' && !Array.isArray(parsed.sessions)) {
         const s4 = parsed.sessions['4:00 PM IST'];
         const s10 = parsed.sessions['10:30 PM IST'];
-        if (s4 && s4.assets) {
+        const applySlot = (srcObj, prop) => {
+          if (!srcObj || !srcObj.assets) return;
           state.assets.forEach(a => {
-            const m = s4.assets[a.name];
-            if (m && typeof m.score === 'number') {
-              a.s4pm.score = clampScore(m.score);
-              if (m.reading) a.s4pm.reading = m.reading;
-            }
+            const m = srcObj.assets[a.name];
+            if (!m) return;
+            if (typeof m.score === 'number') a[prop].score = clampScore(m.score);
+            if (m.reading) a[prop].reading = m.reading;
+            if (m.ohlc) a[prop].ohlc = { ...a[prop].ohlc, ...m.ohlc };
           });
-        }
-        if (s10 && s10.assets) {
-          state.assets.forEach(a => {
-            const m = s10.assets[a.name];
-            if (m && typeof m.score === 'number') {
-              a.s1030pm.score = clampScore(m.score);
-              if (m.reading) a.s1030pm.reading = m.reading;
-            }
-          });
-        }
+        };
+        applySlot(s4, 's4pm');
+        applySlot(s10, 's1030pm');
         const latestStamp = (s10 && s10.updated_at) || (s4 && s4.updated_at);
         if (latestStamp) state.lastUpdated = `${latestStamp} (${sourceLabel})`;
       }
 
-      // Support Dashboard export format: { assets: [ ... ] }
       const incomingList = Array.isArray(parsed) ? parsed : parsed.assets;
       if (Array.isArray(incomingList)) {
         incomingList.forEach(item => {
@@ -612,14 +594,13 @@
             a => (item.id && a.id === item.id) || (item.name && a.name.toLowerCase() === item.name.toLowerCase())
           );
           if (match) {
-            if (item.s4pm && typeof item.s4pm.score === 'number') {
-              match.s4pm.score = clampScore(item.s4pm.score);
-              if (item.s4pm.reading) match.s4pm.reading = item.s4pm.reading;
-            }
-            if (item.s1030pm && typeof item.s1030pm.score === 'number') {
-              match.s1030pm.score = clampScore(item.s1030pm.score);
-              if (item.s1030pm.reading) match.s1030pm.reading = item.s1030pm.reading;
-            }
+            ['s4pm', 's1030pm'].forEach(prop => {
+              if (item[prop]) {
+                if (typeof item[prop].score === 'number') match[prop].score = clampScore(item[prop].score);
+                if (item[prop].reading) match[prop].reading = item[prop].reading;
+                if (item[prop].ohlc) match[prop].ohlc = { ...match[prop].ohlc, ...item[prop].ohlc };
+              }
+            });
           }
         });
         state.lastUpdated = `${parsed.exportedAtIST || sourceLabel}`;
@@ -628,7 +609,7 @@
     }
 
     // =========================================================================
-    // 5. LIVE FREE API COLLECTION (Alternative.me + Binance + CFTC COT)
+    // 5. LIVE FREE API COLLECTION (Alternative.me + Binance OHLC + CFTC COT)
     // =========================================================================
     async function collectLiveData(targetSlotOverride = null, triggerLabel = 'Manual Refresh') {
       if (state.isCollecting) return;
@@ -664,24 +645,28 @@
         }
       } catch (_) {}
 
-      // 2. ETHUSDT & SOLUSDT Live 24h Momentum (Binance Public API)
+      // 2. Live Crypto OHLC & Momentum (Binance Public API for BTC, ETH, SOL)
       const binanceAssets = state.assets.filter(a => a.binanceSymbol);
       await Promise.allSettled(binanceAssets.map(async (asset) => {
         try {
           const resp = await fetch(`https://api.binance.com/api/v3/ticker/24hr?symbol=${asset.binanceSymbol}`);
           if (!resp.ok) return;
           const d = await resp.json();
-          const lastPrice = parseFloat(d.lastPrice || 0);
+          const o = parseFloat(d.openPrice || 0);
+          const h = parseFloat(d.highPrice || 0);
+          const l = parseFloat(d.lowPrice || 0);
+          const c = parseFloat(d.lastPrice || 0);
           const pct = parseFloat(d.priceChangePercent || 0);
-          // Map 24h % change (+8% -> +10, -8% -> -10)
-          const mappedScore = clampScore((pct / 8.0) * 10.0);
-          asset[slotProp].score = mappedScore;
-          asset[slotProp].reading = `Binance Live: $${lastPrice.toLocaleString('en-US', { maximumFractionDigits: 2 })} (${pct >= 0 ? '+' : ''}${pct.toFixed(2)}% 24h)`;
+          asset[slotProp].ohlc = { o, h, l, c };
+          if (asset.id !== 'bitcoin') {
+            asset[slotProp].score = clampScore((pct / 8.0) * 10.0);
+            asset[slotProp].reading = `Binance 24h: $${formatPrice(c)} (${pct >= 0 ? '+' : ''}${pct.toFixed(2)}%)`;
+          }
           updatedCount++;
         } catch (_) {}
       }));
 
-      // 3. CFTC COT Socrata API (Gold, Silver, Crude Oil, Natural Gas, US30)
+      // 3. CFTC COT Socrata API (US30, NASDAQ, Gold, Silver, Crude Oil, Natural Gas)
       const cftcAssets = state.assets.filter(a => a.cftcKeyword);
       await Promise.allSettled(cftcAssets.map(async (asset) => {
         try {
@@ -766,7 +751,6 @@
     function renderMarketPulse() {
       const { vix, fii, dii } = state.marketPulse;
 
-      // VIX
       const vVal = Number(vix.value || 0);
       const vChg = Number(vix.changePct || 0);
       document.getElementById('vixValue').textContent = vVal.toFixed(2);
@@ -787,7 +771,6 @@
       }
       document.getElementById('vixDate').textContent = `Updated: ${vix.date || 'Latest'} • Lower VIX = Calm / Bullish bias`;
 
-      // FII
       document.getElementById('fiiBuy').textContent = formatCr(fii.buy);
       document.getElementById('fiiSell').textContent = formatCr(fii.sell);
       const fiiNet = Number(fii.net || (fii.buy - fii.sell));
@@ -798,7 +781,6 @@
       }`;
       document.getElementById('fiiDate').textContent = `Provisional Cash Segment • ${fii.date || 'Latest'}`;
 
-      // DII
       document.getElementById('diiBuy').textContent = formatCr(dii.buy);
       document.getElementById('diiSell').textContent = formatCr(dii.sell);
       const diiNet = Number(dii.net || (dii.buy - dii.sell));
@@ -890,6 +872,36 @@
       `;
     }
 
+    function buildOHLCStrip(ohlc) {
+      const o = ohlc ? ohlc.o : null;
+      const h = ohlc ? ohlc.h : null;
+      const l = ohlc ? ohlc.l : null;
+      const c = ohlc ? ohlc.c : null;
+      const closeColor = (o !== null && c !== null) ? (c >= o ? 'text-emerald-400' : 'text-rose-400') : 'text-white';
+      return `
+        <div class="pt-2.5 border-t border-slate-800/80">
+          <div class="grid grid-cols-4 gap-1.5 text-center">
+            <div class="bg-slate-900/80 border border-slate-800/80 rounded-lg py-1.5 px-1">
+              <div class="text-[9px] uppercase tracking-wider text-slate-500 font-semibold">Open</div>
+              <div class="font-mono text-[11px] font-semibold text-slate-200 mt-0.5 truncate">${formatPrice(o)}</div>
+            </div>
+            <div class="bg-slate-900/80 border border-slate-800/80 rounded-lg py-1.5 px-1">
+              <div class="text-[9px] uppercase tracking-wider text-slate-500 font-semibold">High</div>
+              <div class="font-mono text-[11px] font-semibold text-emerald-400 mt-0.5 truncate">${formatPrice(h)}</div>
+            </div>
+            <div class="bg-slate-900/80 border border-slate-800/80 rounded-lg py-1.5 px-1">
+              <div class="text-[9px] uppercase tracking-wider text-slate-500 font-semibold">Low</div>
+              <div class="font-mono text-[11px] font-semibold text-rose-400 mt-0.5 truncate">${formatPrice(l)}</div>
+            </div>
+            <div class="bg-slate-900/80 border border-slate-800/80 rounded-lg py-1.5 px-1">
+              <div class="text-[9px] uppercase tracking-wider text-slate-500 font-semibold">Close</div>
+              <div class="font-mono text-[11px] font-bold ${closeColor} mt-0.5 truncate">${formatPrice(c)}</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     function renderCards() {
       const grid = document.getElementById('cardsGrid');
       const filtered = state.activeFilter === 'All' ? state.assets : state.assets.filter(a => a.assetClass === state.activeFilter);
@@ -925,7 +937,7 @@
             </div>`;
 
         return `
-          <article class="bg-cardbg border border-cardborder hover:border-slate-700 rounded-2xl p-4 sm:p-5 shadow-lg transition flex flex-col justify-between gap-4">
+          <article class="bg-cardbg border border-cardborder hover:border-slate-700 rounded-2xl p-4 sm:p-5 shadow-lg transition flex flex-col justify-between gap-3.5">
             <div class="flex items-start justify-between gap-3">
               <div>
                 <span class="inline-block text-[10px] font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 px-2 py-0.5 rounded-md">${asset.assetClass}</span>
@@ -938,31 +950,9 @@
             </div>
             ${buildBidirectionalMeter(current.score, isCompare ? asset.s4pm.score : null)}
             ${compareRowHtml}
-            <div class="pt-2 border-t border-slate-800/80">
-              <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1.5">
-                <span>Manual Override (${state.viewMode === '4pm' ? '4:00 PM' : '10:30 PM'} IST)</span>
-                <span class="font-mono font-semibold text-slate-200" id="sliderVal-${asset.id}">${formatSignedScore(current.score)}</span>
-              </div>
-              <input type="range" min="-10" max="10" step="0.1" value="${current.score}" data-asset-id="${asset.id}" class="sentiment-slider" aria-label="Override sentiment score for ${asset.name}" />
-            </div>
+            ${buildOHLCStrip(current.ohlc)}
           </article>`;
       }).join('');
-
-      grid.querySelectorAll('.sentiment-slider').forEach(slider => {
-        slider.addEventListener('input', (e) => {
-          const id = e.target.dataset.assetId;
-          const val = clampScore(e.target.value);
-          const asset = state.assets.find(a => a.id === id);
-          if (!asset) return;
-          const targetProp = state.viewMode === '4pm' ? 's4pm' : 's1030pm';
-          asset[targetProp].score = val;
-          asset[targetProp].reading = `Manual Survey Override (${formatSignedScore(val)} / 10)`;
-          renderKPIs();
-          const lbl = document.getElementById(`sliderVal-${id}`);
-          if (lbl) lbl.textContent = formatSignedScore(val);
-        });
-        slider.addEventListener('change', () => renderCards());
-      });
     }
 
     function renderAll() {
