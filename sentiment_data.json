@@ -36,8 +36,119 @@
       }
     },
     "10:30 PM IST": {
-      "updated_at": null,
-      "assets": {}
+      "updated_at": "30 Dec 2026 21:59 IST",
+      "assets": {
+        "US30 (Dow Jones)": {
+          "score": 0.2,
+          "reading": "CFTC COT (2026-12-21): Net +0.4K (+0.5% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 50448.66,
+            "h": 50495.69,
+            "l": 50136.48,
+            "c": 50141.76
+          }
+        },
+        "NASDAQ": {
+          "score": 3.9,
+          "reading": "CFTC COT (2026-12-21): Net +37.2K (+13.8% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 24973.02,
+            "h": 24999.65,
+            "l": 24760.0,
+            "c": 24777.13
+          }
+        },
+        "Gold (XAU/USD & MCX)": {
+          "score": 10.0,
+          "reading": "CFTC COT (2026-12-21): Net +169.8K (+45.8% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 3543.7,
+            "h": 3543.7,
+            "l": 3543.7,
+            "c": 3543.7
+          }
+        },
+        "Silver (XAG/USD & MCX)": {
+          "score": 3.0,
+          "reading": "CFTC COT (2026-12-21): Net +11.8K (+10.5% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 40.88,
+            "h": 40.88,
+            "l": 40.88,
+            "c": 40.88
+          }
+        },
+        "Crude Oil (WTI / MCX)": {
+          "score": 0.5,
+          "reading": "CFTC COT (2026-12-21): Net +30.0K (+1.6% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 76.8,
+            "h": 76.8,
+            "l": 76.8,
+            "c": 76.8
+          }
+        },
+        "Natural Gas (NG / MCX)": {
+          "score": -4.5,
+          "reading": "CFTC COT (2026-12-21): Net -233.2K (-15.6% OI)",
+          "source": "CFTC COT",
+          "ohlc": {
+            "o": 2.74,
+            "h": 2.74,
+            "l": 2.74,
+            "c": 2.74
+          }
+        },
+        "Nifty 50": {
+          "score": -2.0,
+          "reading": "Close 25,078.65 (-0.78%)",
+          "source": "Yahoo Finance",
+          "ohlc": {
+            "o": 25322.3,
+            "h": 25496.3,
+            "l": 25027.25,
+            "c": 25078.65
+          }
+        },
+        "Sensex": {
+          "score": -1.7,
+          "reading": "Close 81,642.69 (-0.66%)",
+          "source": "Yahoo Finance",
+          "ohlc": {
+            "o": 82376.35,
+            "h": 82940.27,
+            "l": 81465.57,
+            "c": 81642.69
+          }
+        },
+        "Bank Nifty": {
+          "score": -0.8,
+          "reading": "Close 62,653.45 (-0.31%)",
+          "source": "Yahoo Finance",
+          "ohlc": {
+            "o": 63037.95,
+            "h": 63366.25,
+            "l": 62397.25,
+            "c": 62653.45
+          }
+        },
+        "Gift-Nifty": {
+          "score": -2.0,
+          "reading": "Close 25,078.65 (-0.78%)",
+          "source": "Yahoo Finance",
+          "ohlc": {
+            "o": 25322.3,
+            "h": 25496.3,
+            "l": 25027.25,
+            "c": 25078.65
+          }
+        }
+      }
     }
   }
 }
